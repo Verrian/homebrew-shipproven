@@ -3,17 +3,17 @@
 class ShipProven < Formula
   desc "Terminal client for ShipProven"
   homepage "https://github.com/Verrian/homebrew-shipproven"
-  version "0.0.272"
+  version "0.0.273"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://storage.googleapis.com/downloads-product-first/ship-proven/v0.0.272/ship-proven-darwin-arm64"
-      sha256 "22c92c79f8104776371dac448da8613d2595083a8257e2381f2fc73d01a9be2a"
+      url "https://storage.googleapis.com/downloads-product-first/ship-proven/v0.0.273/ship-proven-darwin-arm64"
+      sha256 "b049e660fdb93e51d8832f6e9d42f1659fb1e75e5100b7eb0e53101e660dfc01"
     end
     on_intel do
-      url "https://storage.googleapis.com/downloads-product-first/ship-proven/v0.0.272/ship-proven-darwin-amd64"
-      sha256 "c5059404ee7b57d02e6861b6e61af51d135a7fd9e1c3239674de18c5842841fe"
+      url "https://storage.googleapis.com/downloads-product-first/ship-proven/v0.0.273/ship-proven-darwin-amd64"
+      sha256 "931ee1bc5a4497bdac4c53548cfaa5e1bc76bf6f9229ea041da8cc6b03d0b14f"
     end
   end
 
@@ -26,6 +26,6 @@ class ShipProven < Formula
   test do
     # `version` needs no cluster, no config and no network — the only
     # subcommand that can run in a sandbox with nothing set up.
-    assert_match "0.0.272", shell_output("#{bin}/ship-proven version")
+    assert_match "0.0.273", shell_output("#{bin}/ship-proven version")
   end
 end
